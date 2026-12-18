@@ -1,11 +1,9 @@
 # Controle de créditos de agentes
 
-Aplicação Streamlit para o time interno gerenciar os contratos de créditos de cada cliente e dividir
-esses créditos entre os usuários do cliente. Ela só grava na tabela de contratos (`credit_contracts`).
-Os créditos gastos são apenas consultados. Quem bloqueia os agentes é o serviço de agentes, que lê o
-mesmo banco.
+Aplicação Streamlit para gerenciar a quantidade de créditos disponíveis para cada cliente e dividir
+esses créditos entre os usuários do cliente.
 
-Este projeto é um spike para aprender desenvolvimento guiado por especificação (Spec Kit). Ele não
+Este projeto é um spike para aprender Spec Driven Delevopment e o uso do Spec Kit. Ele não
 está pronto para produção.
 
 ## Requisitos
