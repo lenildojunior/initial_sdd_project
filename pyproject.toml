@@ -1,0 +1,9 @@
+[project]
+name = "agent-credit-control"
+version = "0.1.0"
+description = "Manage credit contracts per client and distribute credits among users"
+requires-python = ">=3.13"
+dependencies = ["streamlit>=1.40"]
+
+[tool.uv]
+package = false
